@@ -1,5 +1,38 @@
 # 💫 About Me:
-<br>Aspiring Data Analyst and Data Scientist
+<br>👋Hi! I'm an aspiring **Data Analyst & Data Scientist** passionate about turning raw data into meaningful insights and solving real-world problems through data.
+
+ 📊 Interests
+* Data Analytics & Data Science
+* Exploratory Data Analysis (EDA)
+* Data Visualization & Storytelling
+* Statistics
+* Business Intelligence
+* Machine Learning
+
+🛠️ Tech Stack
+Languages: Python, SQL, R
+Data Analysis: Pandas, NumPy, Excel
+Visualization & BI: Power BI, Matplotlib, Seaborn
+Machine Learning: Scikit-learn
+Databases: MySQL, PostgreSQL, Microsoft SQL Server, SQLite
+Tools: Jupyter Notebook, Google Colab, Git & GitHub
+
+🌱 Currently Learning
+* Advanced SQL
+* Statistics for Data Science
+* Power BI & DAX
+* Machine Learning
+* Real-world Data Analytics projects
+
+🚀 What I'm Working On
+Building data-driven projects that involve **data cleaning, analysis, visualization, and machine learning**, while continuously improving my problem-solving and analytical skills.
+
+🎯 Goal
+To build a strong career in **Data Analytics** and grow into **Data Science** by continuously learning, experimenting, and working on real-world problems.
+
+🤝 Let's Connect
+I'm always open to learning, collaborating on interesting data projects, and connecting with others who are passionate about data.
+
 
 
 ## 🌐 Socials:
